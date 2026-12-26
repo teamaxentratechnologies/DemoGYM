@@ -1,0 +1,6 @@
+{
+  "name": "IronVault Fitness",
+  "description": "IronVault Fitness — Build Your Limits. Break Your Records. A luxury high-performance gym website demo created by Axentra Technologies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
